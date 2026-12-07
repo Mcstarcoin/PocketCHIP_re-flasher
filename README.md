@@ -93,6 +93,18 @@ Next Thing Co. published:
 | Download (GitHub copy) | [releases/download/images/stable-pocketchip-b126.zip](https://github.com/Mcstarcoin/PocketCHIP_re-flasher/releases/download/images/stable-pocketchip-b126.zip) |
 | Download (Internet Archive) | [archive.org/download/C.h.i.p.FlashCollection/stable-pocketchip-b126.zip](https://archive.org/download/C.h.i.p.FlashCollection/stable-pocketchip-b126.zip) |
 
+The GitHub release also has the **stable GUI (Debian desktop, XFCE)** image:
+
+| | |
+|---|---|
+| File | `stable-gui-b149.zip` |
+| Build | stable branch, GUI flavor, build 149 |
+| Size | 1,047,952,304 bytes (~999 MB) |
+| MD5 | `c665977b530a060f7e2d48bb1ce5c138` |
+| SHA-1 | `94ae9825ceb59476326009c3ff988e88ccc0d449` |
+| Download (GitHub copy) | [releases/download/images/stable-gui-b149.zip](https://github.com/Mcstarcoin/PocketCHIP_re-flasher/releases/download/images/stable-gui-b149.zip) |
+| Download (Internet Archive) | [archive.org/download/C.h.i.p.FlashCollection/stable-gui-b149.zip](https://archive.org/download/C.h.i.p.FlashCollection/stable-gui-b149.zip) |
+
 The flasher detects the NAND chip and picks the matching files.
 
 The zip holds the files for every NAND type as a backup. 
@@ -108,6 +120,8 @@ Choose them under **Advanced > Flavour / Branch**:
 | GUI (Debian + XFCE) | `stable-gui-b149.zip` | `testing-gui-b543.zip` |
 | Server (headless Debian) | `stable-server-b149.zip` | `testing-server-b543.zip` |
 | Buildroot (minimal) | `stable-buildroot-b34.zip` | `testing-buildroot-b23.zip` |
+
+The two stable PocketCHIP and GUI images are on GitHub and the Internet Archive. The others are only on the Internet Archive.
 
 Download order when the source is **Auto**: an already-downloaded copy, then the
 GitHub release, then the Internet Archive, then the old jfpossibilities mirror
